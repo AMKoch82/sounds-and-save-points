@@ -37,3 +37,29 @@
 .year-pagination{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;border-top:1px solid var(--line);padding:26px 0 44px}.year-pagination a{padding:12px 0;font-size:14px;color:var(--acid)}.year-pagination a:nth-child(2){text-align:center}.year-pagination a:last-child{text-align:right}
 @media(max-width:850px){.edition-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.archive-hero{grid-template-columns:1fr;gap:20px;padding:28px 0}.archive-hero .archive-back{margin-bottom:16px}.archive-date{text-align:left;font-size:28px}.archive-collage{max-width:360px}.edition-grid{gap:10px;padding:20px 0 36px}.edition-info{padding:12px}.edition-year{font-size:29px}.edition-info h2{font-size:14px}.archive-entry{grid-template-columns:1fr;gap:15px;padding:29px 0}.archive-entry .gallery{max-width:290px}.archive-entry h2{font-size:clamp(2rem,8vw,3rem)}.archive-letter-copy p,.archive-note p{font-size:15px}.archive-subheading{padding-top:22px}.archive-index-hero h1{font-size:clamp(3.6rem,12vw,6rem)}}
+
+/* Inline, on-demand listening — matches the existing dark editorial design. */
+.embed-trigger{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid #65694f;background:transparent;color:var(--acid);border-radius:3px;cursor:pointer;font-size:12px;font-weight:650;line-height:1.4;padding:6px 10px;margin:3px 0 3px 9px;vertical-align:baseline;white-space:normal}
+.embed-trigger:not(.is-playing)::before{content:"▶";font-size:9px}
+.embed-trigger:hover,.embed-trigger.is-playing,.embed-play-icon.is-playing{background:var(--acid);color:var(--bg)}
+.embed-play-icon{background:transparent;cursor:pointer;flex-shrink:0;padding:0}
+.embed-trigger:focus-visible,.embed-play-icon:focus-visible,.embed-close:focus-visible,.embed-external:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
+.embedded-player{width:100%;min-width:0;max-width:760px;margin:12px 0 20px;border:1px solid var(--line);background:var(--panel);border-radius:5px;overflow:hidden;grid-column:1/-1}
+.track>.embedded-player{margin:0 0 4px}
+.embed-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px;padding:8px 12px;border-bottom:1px solid var(--line)}
+.embed-provider{font-size:11px;text-transform:uppercase;letter-spacing:.1em;font-weight:700;color:var(--muted)}
+.embed-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.embed-external,.embed-close{font-size:12px;color:var(--acid);text-decoration:none;line-height:1.5;white-space:normal}
+.embed-close{font:inherit;font-size:12px;background:transparent;border:1px solid var(--line);border-radius:3px;padding:3px 8px;cursor:pointer;color:var(--ink)}
+.embed-external:hover,.embed-close:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.embed-frame{border:0;width:100%;display:block;min-width:0;background:#100f0e}
+.embedded-youtube .embed-frame{aspect-ratio:16/9;min-height:200px;height:auto}
+.embedded-spotify .embed-frame{height:352px}
+.year-playlist{margin-top:28px;padding:22px 0;border-bottom:1px solid var(--line)}
+.year-playlist-header{display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap}
+.year-playlist-copy .eyebrow{color:var(--acid)}
+.playlist-heading{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.04em;line-height:1.12;font-weight:400;margin:8px 0 0}
+.year-playlist-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.year-playlist-actions .embed-trigger{margin:0;padding:9px 13px}
+.year-playlist .embedded-player{margin:22px 0 0}
+@media(max-width:650px){.year-playlist{margin-top:18px;padding:20px 0}.year-playlist-header{gap:16px}.embed-toolbar{padding:8px 10px}.embed-actions{gap:10px}.embed-trigger{font-size:12px;padding:6px 9px;margin-left:7px}.embedded-player{margin-bottom:16px}.track>.embedded-player{margin:0}.embedded-youtube .embed-frame{min-height:200px}.year-playlist-actions{gap:12px}}
