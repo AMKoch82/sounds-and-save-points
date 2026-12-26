@@ -5,3 +5,35 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 /* Game prose and selected tracks precede the screenshots, as in the original list. */
 .game-entry .entry-heading{order:0}.game-entry .entry-copy{order:1}.game-entry .gallery{order:2}
+
+/* Archive — the existing editorial system, extended for the earlier editions. */
+.archive-intro{color:var(--muted);margin-top:9px}
+.archive-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,42%);gap:36px;align-items:center;padding:60px 0 38px;border-bottom:1px solid var(--line)}
+.archive-hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.3rem,4.6vw,4.6rem);letter-spacing:-.055em;line-height:1.03;margin:12px 0}
+.archive-hero .archive-back{display:inline-block;color:var(--muted);margin-bottom:28px;font-size:13px}
+.archive-back:hover{color:var(--acid)}
+.archive-bigyear{color:var(--acid);font-size:clamp(4rem,9vw,9rem);letter-spacing:-.08em;line-height:.95;margin:14px 0;font-family:var(--serif)}
+.archive-collage,.edition-cover{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:hidden;background:var(--panel);gap:3px}
+.archive-collage img,.edition-cover img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.archive-collage:has(img:only-child),.edition-cover:has(img:only-child){grid-template-columns:1fr}
+.archive-collage:has(img:nth-child(3):last-child) img:first-child,.edition-cover:has(img:nth-child(3):last-child) img:first-child{grid-row:span 2;height:100%}
+.archive-index-hero h1{font-size:clamp(4rem,8vw,8rem)}.archive-index-hero p{color:var(--muted);font-size:17px;margin:16px 0}.archive-date{color:var(--muted);font-family:var(--serif);font-size:clamp(2rem,5vw,4.5rem);letter-spacing:-.05em;text-align:right}
+.edition-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:30px 0 64px}
+.edition-card{background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column;transition:border-color .2s;overflow:hidden}
+.edition-card:hover,.edition-card:focus-visible{border-color:var(--acid)}
+.edition-cover{aspect-ratio:1.5;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}
+.edition-cover img{height:100%;object-fit:cover;aspect-ratio:auto}
+.edition-cover:has(img:nth-child(2):last-child){grid-template-rows:1fr}
+.edition-cover:has(img:only-child){grid-template-rows:1fr}
+.edition-info{display:grid;grid-template-columns:1fr auto;gap:8px;padding:20px}.edition-year{font-family:var(--serif);color:var(--acid);font-size:40px;letter-spacing:-.045em;line-height:1}.edition-arrow{color:var(--muted)}.edition-info h2{grid-column:1/-1;font-size:17px;font-weight:500;line-height:1.36}
+.archive-letter{border-bottom:1px solid var(--line);padding:25px 0}.archive-letter summary{cursor:pointer;color:var(--acid);font-weight:640;font-size:17px}.archive-letter-copy{padding-top:20px;max-width:910px}
+.archive-letter-copy p,.archive-note p{font-size:16px;line-height:1.8;margin:0 0 15px;overflow-wrap:anywhere}
+.archive-reviews{padding-top:40px}.archive-entry{padding:39px 0;grid-template-columns:minmax(180px,27%) 1fr}.archive-entry.without-art{grid-template-columns:1fr;gap:14px}.archive-entry.without-art .entry-heading,.archive-entry.without-art .entry-copy{grid-column:1;max-width:910px}
+.archive-entry h2{font-size:clamp(2rem,3.9vw,3.5rem)}
+.archive-entry .artist{font-size:17px}.archive-entry .entry-copy p{overflow-wrap:anywhere}
+.archive-entry .archive-linkline{margin:0 0 9px;line-height:1.55}.archive-tracklist{padding:14px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px!important}.track-search{color:var(--acid);text-decoration:underline;text-underline-offset:3px}
+.archive-subheading{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.5rem);padding:30px 0 12px;letter-spacing:-.04em;color:var(--acid);border-bottom:1px solid var(--line)}
+.archive-note{padding:18px 0;max-width:900px}.archive-tail{padding:35px 0}.archive-tail h3{font-family:var(--serif);font-size:27px;letter-spacing:-.03em;margin:24px 0 15px;color:var(--acid)}.email-image{max-width:270px;margin:14px 0}
+.year-pagination{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;border-top:1px solid var(--line);padding:26px 0 44px}.year-pagination a{padding:12px 0;font-size:14px;color:var(--acid)}.year-pagination a:nth-child(2){text-align:center}.year-pagination a:last-child{text-align:right}
+@media(max-width:850px){.edition-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.archive-hero{grid-template-columns:1fr;gap:20px;padding:28px 0}.archive-hero .archive-back{margin-bottom:16px}.archive-date{text-align:left;font-size:28px}.archive-collage{max-width:360px}.edition-grid{gap:10px;padding:20px 0 36px}.edition-info{padding:12px}.edition-year{font-size:29px}.edition-info h2{font-size:14px}.archive-entry{grid-template-columns:1fr;gap:15px;padding:29px 0}.archive-entry .gallery{max-width:290px}.archive-entry h2{font-size:clamp(2rem,8vw,3rem)}.archive-letter-copy p,.archive-note p{font-size:15px}.archive-subheading{padding-top:22px}.archive-index-hero h1{font-size:clamp(3.6rem,12vw,6rem)}}
